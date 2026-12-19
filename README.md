@@ -24,6 +24,8 @@ También trabajo con **VB.NET, Windows Forms, MySQL, PL/SQL y Windows Server**.
 **[API Taller Mecánico](https://github.com/Octavio-Byteh/taller-mecanico-api)**: API REST para administrar un taller automotriz, con clientes, vehículos, órdenes de servicio con flujo de estados y reportes de ingresos.
 .NET 8 · Web API · EF Core · SQL Server con procedimientos almacenados · pruebas unitarias con xUnit · Swagger
 
+(https://github.com/Octavio-Byteh/taller-mecanico-web)
+
 ### 🌱 Ahora mismo
 
 - Ampliando la API del taller con un frontend en Angular
